@@ -1,0 +1,40 @@
+================================================================================
+CONCRETE CRACK SEGMENTATION - MODEL PERFORMANCE SUMMARY
+================================================================================
+
+FINAL EVALUATION METRICS (with post-processing):
+--------------------------------------------------------------------------------
+  IoU (Intersection over Union): 0.3160
+  Dice Score (F1):               0.4695
+  F1 Score:                      0.4695
+  Pixel Accuracy:                0.9789
+  Precision:                     0.3559
+  Recall:                        0.7992
+
+TRAINING SUMMARY:
+--------------------------------------------------------------------------------
+  Total Epochs:                  30
+  Best Validation IoU:           0.4734
+  Best Validation Dice:          0.6415
+  Final Training Loss:           0.2995
+  Final Validation Loss:         0.2142
+
+QUALITATIVE OBSERVATIONS:
+--------------------------------------------------------------------------------
+Strengths:
+  • Moderate crack detection performance
+
+Potential Weaknesses:
+  • Lower precision - may produce false positives
+
+SUGGESTED IMPROVEMENTS:
+--------------------------------------------------------------------------------
+  1. Increase training data through additional augmentation
+  2. Experiment with different encoder backbones (ResNet50, EfficientNet)
+  3. Adjust loss function weights (Dice vs BCE)
+  4. Fine-tune post-processing parameters
+  5. Apply test-time augmentation for more robust predictions
+  6. Consider ensemble methods with multiple models
+  7. Implement attention mechanisms for better feature focus
+
+================================================================================
