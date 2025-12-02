@@ -1,140 +1,22 @@
-# Python
+# Ignore dataset directories (large, sensitive, or user data)
+/Dataset (Classification)/
+/Dataset (Segmentation)/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache and bytecode
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-pip-wheel-metadata/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
 
-# Virtual Environments
-.venv/
-venv/
-ENV/
+# Virtual envs
 env/
-.env
-.venv
-pip-log.txt
-pip-delete-this-directory.txt
+venv/
 
-# Jupyter Notebook
-.ipynb_checkpoints
-*/.ipynb_checkpoints/*
-
-# IPython
-profile_default/
-ipython_config.py
-
-# Environment variables
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# IDE
+# IDE / editor
 .vscode/
-.idea/
-*.swp
-*.swo
-*~
 
-# OS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
+# OS files
 Thumbs.db
-
-# Model files (keep the trained model, exclude temporary ones)
-*.h5
-*.hdf5
-*.pb
-*.pkl
-*.pickle
-!best_inceptionv3_crack.keras
-
-# Large data files
-*.zip
-*.tar.gz
-*.rar
-*.7z
-
-# CUDA installation files (can be re-downloaded)
-*.deb
-*.deb.*
-
-# Logs
-*.log
-logs/
-tensorboard_logs/
-
-# Temporary files
-*.tmp
-*.temp
-temp/
-tmp/
-
-# Analysis outputs (keep the notebooks, exclude large outputs)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.pdf
-!sample_*.png
-!comprehensive_model_analysis.png
-!sample_predictions_analysis.png
-
-# Model checkpoints (keep the best one)
-checkpoints/
-*.ckpt
-*.ckpt.*
-
-# TensorBoard
-tensorboard/
-runs/
-
-# WSL specific
-.wslconfig
-
-# Windows specific
-desktop.ini
-$RECYCLE.BIN/
-
-# Project specific exclusions
-# Keep the dataset structure but exclude if too large
-# SDNET2018/  # Uncomment if dataset is too large for repo
-
-# Keep important files
-!README.md
-!requirements.txt
-!WSL2_GPU_Setup.md
-!ANALYSIS_SUMMARY.md
-!run_comprehensive_analysis.py
-!comprehensive_model_analysis.ipynb
-!Concrete_Crack_InceptionV3.ipynb
-!Concrete_Crack_InceptionV3.gpu.ran.ipynb
-
-
-
-# Exclude executed notebooks with large outputs (optional)
-# Uncomment if the .gpu.ran.ipynb file is too large
-# Concrete_Crack_InceptionV3.gpu.ran.ipynb
+ehthumbs.db
+Desktop.ini
